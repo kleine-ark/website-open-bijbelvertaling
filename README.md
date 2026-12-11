@@ -8,6 +8,12 @@ De Open Vertaling (OV) is een herziening van de Statenvertaling in hedendaags Ne
 
 **[Lees op openvertaling.nl](https://openvertaling.nl)**
 
+## Overdracht aan William Carey Missions
+
+De Open Vertaling is begonnen bij De Kleine Ark. Op 15 november 2026 is de Open Vertaling door De Kleine Ark (`kleine-ark`) overgedragen aan William Carey Missions. Deze repository is de oorspronkelijke repository.
+
+De actuele tekst van de vertaling staat bij code4missions op GitHub: **[code4missions/open-vertaling](https://github.com/code4missions/open-vertaling)**.
+
 ## Lezen en gebruiken
 
 De website publiceert één Nederlandse leeseditie met de Godsnaam **HEERE**. Je kunt hoofdstukken lezen, zoeken, kanttekeningen raadplegen, leesinstellingen aanpassen en de tekst laten voorlezen. Downloads en een Markdown-uitgave maken de tekst ook buiten de lezer toegankelijk.
