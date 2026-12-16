@@ -12,9 +12,11 @@ De Open Vertaling (OV) is een herziening van de Statenvertaling in hedendaags Ne
 
 Op 15 november 2026 heeft De Kleine Ark de Open Vertaling overgedragen aan William Carey Missions. Dit is de oorspronkelijke repository van De Kleine Ark.
 
+**Open Parafrase Weergave heet nu Open Woord.** Lees de parafrase op [openwoord.nl](https://openwoord.nl/) en de Open Vertaling op [openvertaling.nl](https://openvertaling.nl/). Het oorspronkelijke adres [open-parafrase-weergave.nl](https://open-parafrase-weergave.nl/) is ook bereikbaar.
+
 Bij Code4Missions vind je de [actuele tekst](https://github.com/code4missions/open-vertaling) en [informatie over het project en de betrokken organisaties](https://github.com/code4missions/open-vertaling#over-het-project).
 
-**De Kleine Ark blijft [Open Gods Word](https://opengodsword.com/) als eigen website beheren.** Daar vind je onder meer Bijbelkaarten, woordenboeken en achtergrondinformatie.
+**De Kleine Ark blijft Open Gods Word als eigen website beheren op [opengodsword.com](https://opengodsword.com/).** Daar vind je onder meer Bijbelkaarten, woordenboeken en achtergrondinformatie.
 
 ## Lezen en gebruiken
 
@@ -27,7 +29,7 @@ De Statenvertaling van 1888 vormt de controlebron. De oorspronkelijke teksten en
 | Site | Inhoud |
 |---|---|
 | [Open Vertaling](https://openvertaling.nl) | De herziene Statenvertaling, kanttekeningen en downloads |
-| [Open Parafrase Weergave](https://open-parafrase-weergave.nl) | Gods Woord in begrijpelijke taal, als parafrase in concept |
+| [Open Woord](https://openwoord.nl/) | Gods Woord in begrijpelijke taal, als parafrase in concept |
 | [Open Gods Word](https://opengodsword.com) | Encyclopedie, kaarten, grondteksten, woordenboeken en broninformatie |
 
 ## Lokaal ontwikkelen
