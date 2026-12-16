@@ -10,9 +10,11 @@ De Open Vertaling (OV) is een herziening van de Statenvertaling in hedendaags Ne
 
 ## Overdracht aan William Carey Missions
 
-De Open Vertaling is begonnen bij De Kleine Ark. Op 15 november 2026 is de Open Vertaling door De Kleine Ark (`kleine-ark`) overgedragen aan William Carey Missions. Deze repository is de oorspronkelijke repository.
+Op 15 november 2026 heeft De Kleine Ark de Open Vertaling overgedragen aan William Carey Missions. Dit is de oorspronkelijke repository van De Kleine Ark.
 
-De actuele tekst van de vertaling staat bij code4missions op GitHub: **[code4missions/open-vertaling](https://github.com/code4missions/open-vertaling)**.
+Bij Code4Missions vind je de [actuele tekst](https://github.com/code4missions/open-vertaling) en [informatie over het project en de betrokken organisaties](https://github.com/code4missions/open-vertaling#over-het-project).
+
+**De Kleine Ark blijft [Open Gods Word](https://opengodsword.com/) als eigen website beheren.** Daar vind je onder meer Bijbelkaarten, woordenboeken en achtergrondinformatie.
 
 ## Lezen en gebruiken
 
