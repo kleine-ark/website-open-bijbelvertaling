@@ -602,8 +602,6 @@
 #content.reading-mode .verse-cell.col-margin2026,
 #content.reading-mode .verse-cell.col-margin1637,
 #content.reading-mode .verse-cell.col-marginSV1888,
-#content.reading-mode .verse-cell.col-nbg51,
-#content.reading-mode .verse-cell.col-hsv,
 #content.reading-mode .verse-cell.col-hebrew,
 #content.reading-mode .verse-cell.col-diff,
 #content.reading-mode .verse-cell.col-noteDiff {
@@ -617,8 +615,6 @@
 #content.reading-mode.hide-margin2026 .col-margin2026,
 #content.reading-mode.hide-margin1637 .col-margin1637,
 #content.reading-mode.hide-marginSV1888 .col-marginSV1888,
-#content.reading-mode.hide-nbg51 .col-nbg51,
-#content.reading-mode.hide-hsv .col-hsv,
 #content.reading-mode.hide-hebrew .col-hebrew,
 #content.reading-mode.hide-diff .col-diff,
 #content.reading-mode.hide-noteDiff .col-noteDiff {
@@ -647,8 +643,6 @@
 #content.reading-mode.layout-eronder .verse-cell.col-margin2026,
 #content.reading-mode.layout-eronder .verse-cell.col-margin1637,
 #content.reading-mode.layout-eronder .verse-cell.col-marginSV1888,
-#content.reading-mode.layout-eronder .verse-cell.col-nbg51,
-#content.reading-mode.layout-eronder .verse-cell.col-hsv,
 #content.reading-mode.layout-eronder .verse-cell.col-hebrew,
 #content.reading-mode.layout-eronder .verse-cell.col-diff,
 #content.reading-mode.layout-eronder .verse-cell.col-noteDiff {
@@ -2428,8 +2422,6 @@ body.show-chapter-intro #chapter-intro { display: block !important; }
 #content.reading-mode.layout-eronder.hide-margin1637 .col-margin1637,
 #content.reading-mode.layout-eronder.hide-marginSV1888 .col-marginSV1888,
 #content.reading-mode.layout-eronder.hide-margin2026 .col-margin2026,
-#content.reading-mode.layout-eronder.hide-nbg51 .col-nbg51,
-#content.reading-mode.layout-eronder.hide-hsv .col-hsv,
 #content.reading-mode.layout-eronder.hide-hebrew .col-hebrew,
 #content.reading-mode.layout-eronder.hide-diff .col-diff,
 #content.reading-mode.layout-eronder.hide-noteDiff .col-noteDiff {
@@ -2589,8 +2581,6 @@ html {
 }
 .col-opmerkingen { background: #fff8f0; font-size: 13px; }
 .col-notes { background: var(--yellow-tint); font-size: 13px; }
-.col-nbg51 { background: #f5f5f0; font-size: 14px; color: #444; }
-.col-hsv { background: #f0f4f5; font-size: 14px; color: #444; }
 .col-sv1888 { background: #f4f2ee; font-size: 14px; color: #444; }
 .col-margin1637 { background: #f8f3e8; font-size: 13px; }
 .col-margin2026 { background: #fff; font-size: 13px; }
@@ -2653,8 +2643,6 @@ html {
 #content.hide-2026 [data-col="2026"] { display: none; }
 #content.hide-opmerkingen [data-col="opmerkingen"] { display: none; }
 #content.hide-notes [data-col="notes"] { display: none; }
-#content.hide-nbg51 [data-col="nbg51"] { display: none; }
-#content.hide-hsv [data-col="hsv"] { display: none; }
 #content.hide-sv1888 [data-col="sv1888"] { display: none; }
 #content.hide-diff [data-col="diff"] { display: none; }
 #content.hide-noteDiff [data-col="noteDiff"] { display: none; }
@@ -4466,8 +4454,6 @@ body.kt-popup-mode .col-2026 sup.note-marker:hover {
 #content.reading-mode.hide-margin2026 .col-margin2026,
 #content.reading-mode.hide-margin1637 .col-margin1637,
 #content.reading-mode.hide-marginSV1888 .col-marginSV1888,
-#content.reading-mode.hide-nbg51 .col-nbg51,
-#content.reading-mode.hide-hsv .col-hsv,
 #content.reading-mode.hide-hebrew .col-hebrew,
 #content.reading-mode.hide-diff .col-diff,
 #content.reading-mode.hide-noteDiff .col-noteDiff {

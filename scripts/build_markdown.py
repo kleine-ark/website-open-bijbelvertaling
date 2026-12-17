@@ -11,8 +11,8 @@ Uitvoer (niet in git; de uitrol bouwt hem opnieuw uit de data):
 - markdown/wijzigingsprincipes.md    de vaste vervangingen van SV1888 naar OV
 - achtergrond.html                   achtergrond.md als gewone HTML-pagina
 
-Andere vergelijkingsteksten in de hoofdstukdata zijn auteursrechtelijk beschermd
-en komen hier niet in: het script leest alleen de velden hieronder.
+Het script leest alleen de velden hieronder; andere velden in de hoofdstukdata
+komen hier niet in.
 
 Draai vanuit de repo-root:  python scripts/build_markdown.py
 """

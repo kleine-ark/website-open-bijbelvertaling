@@ -304,7 +304,6 @@ const App = {
         '1637': 'minmax(0, 1fr)', 'margin1637': 'minmax(0, 1fr)',
         'sv1888': 'minmax(0, 1fr)', 'marginSV1888': 'minmax(0, 1fr)',
         '2026': 'minmax(0, 1fr)', 'margin2026': 'minmax(0, 1fr)',
-        'nbg51': 'minmax(0, 1fr)', 'hsv': 'minmax(0, 1fr)',
         'hebrew': 'minmax(0, 1fr)', 'diff': 'minmax(0, 1fr)', 'noteDiff': 'minmax(0, 1fr)'
     },
 

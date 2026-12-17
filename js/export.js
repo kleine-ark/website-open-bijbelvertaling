@@ -58,8 +58,6 @@ const ExportImport = {
                 text2026_html: v.text2026_html || '',
                 marginNotes: v.marginNotes || [],
                 grondtekst: v.grondtekst || [],
-                hsv: v.hsv || '',
-                nbg51: v.nbg51 || '',
                 aandachtspunten: v.aandachtspunten || '',
                 status: 'final'
             }))
